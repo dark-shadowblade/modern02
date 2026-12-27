@@ -1,0 +1,55 @@
+{
+  "title": "How Does an Aeroplane Fly?",
+  "voice": "am_michael",
+  "speed": 1.08,
+  "lead": 0.30,
+  "outro": 0.70,
+  "gap": 0.18,
+  "music": "bed",
+  "sources": [
+    "NASA Glenn Research Center — Four Forces on an Airplane & What Is Lift?",
+    "Federal Aviation Administration — Pilot's Handbook of Aeronautical Knowledge (Aerodynamics of Flight)"
+  ],
+  "lines": [
+    {
+      "text": "How does a giant metal airplane actually stay up in the sky?",
+      "caps": "HOW *DOES A | GIANT *AIRPLANE | STAY *UP?",
+      "gap": 0.20
+    },
+    {
+      "text": "Well, four invisible forces are always pulling on it at once.",
+      "caps": "FOUR *INVISIBLE | *FORCES | PULL AT *ONCE",
+      "gap": 0.18
+    },
+    {
+      "text": "First, the jet engines blast air backward,",
+      "caps": "JET *ENGINES | BLAST *AIR BACK"
+    },
+    {
+      "text": "which shoves the whole plane forward at massive speed.",
+      "caps": "SHOVING IT *FORWARD | AT MASSIVE *SPEED",
+      "gap": 0.20
+    },
+    {
+      "text": "Then comes the magic trick inside the wing,",
+      "caps": "THE *MAGIC TRICK | INSIDE THE *WING"
+    },
+    {
+      "text": "whose curved top forces air to rush over faster,",
+      "caps": "CURVED *TOP | AIR RUSHES *FASTER"
+    },
+    {
+      "text": "creating lower pressure above and higher pressure below.",
+      "caps": "LOW *PRESSURE | HIGH *PRESSURE",
+      "gap": 0.18
+    },
+    {
+      "text": "At the same time, the tilted wing scoops air downward,",
+      "caps": "TILTED *WING | PUSHES AIR *DOWN"
+    },
+    {
+      "text": "so air pushes the wing up, lifting hundreds of tons into the clouds!",
+      "caps": "PUSHING *UP | LIFTING *HUNDREDS | OF *TONS!"
+    }
+  ]
+}

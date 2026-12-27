@@ -1,0 +1,61 @@
+{
+ "duration": 32.046,
+ "voice": "am_michael",
+ "speed": 1.08,
+ "lines": [
+  {
+   "i": 0,
+   "text": "How does a giant metal airplane actually stay up in the sky?",
+   "start": 0.3,
+   "end": 3.826
+  },
+  {
+   "i": 1,
+   "text": "Well, four invisible forces are always pulling on it at once.",
+   "start": 4.026,
+   "end": 7.64
+  },
+  {
+   "i": 2,
+   "text": "First, the jet engines blast air backward,",
+   "start": 7.82,
+   "end": 10.3
+  },
+  {
+   "i": 3,
+   "text": "which shoves the whole plane forward at massive speed.",
+   "start": 10.84,
+   "end": 13.771
+  },
+  {
+   "i": 4,
+   "text": "Then comes the magic trick inside the wing,",
+   "start": 13.971,
+   "end": 16.291
+  },
+  {
+   "i": 5,
+   "text": "whose curved top forces air to rush over faster,",
+   "start": 16.861,
+   "end": 19.771
+  },
+  {
+   "i": 6,
+   "text": "creating lower pressure above and higher pressure below.",
+   "start": 20.211,
+   "end": 23.219
+  },
+  {
+   "i": 7,
+   "text": "At the same time, the tilted wing scoops air downward,",
+   "start": 23.399,
+   "end": 26.409
+  },
+  {
+   "i": 8,
+   "text": "so air pushes the wing up, lifting hundreds of tons into the clouds!",
+   "start": 26.919,
+   "end": 31.166
+  }
+ ]
+}

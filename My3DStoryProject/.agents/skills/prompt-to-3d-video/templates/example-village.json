@@ -1,0 +1,44 @@
+{
+  "title": "Ramu finds a dog",
+  "duration": 8,
+  "fps": 24,
+  "resolution": [
+    1280,
+    720
+  ],
+  "style": "stylized",
+  "environment": {
+    "type": "village"
+  },
+  "camera": {
+    "location": [
+      7,
+      -12,
+      6
+    ],
+    "target": [
+      0,
+      0,
+      1.2
+    ],
+    "lens": 42
+  },
+  "characters": [
+    {
+      "id": "ramu",
+      "position": [
+        0,
+        -2,
+        0
+      ],
+      "scale": 1,
+      "color": [
+        0.25,
+        0.38,
+        0.62
+      ],
+      "action": "walk",
+      "duration": 8
+    }
+  ]
+}
